@@ -1537,6 +1537,328 @@ $$[4Fe-4S]\text{ cluster}$$
   - 植物原本的 endogenous homologous gene
 - 也就是說，外來基因不只是沒有成功增加表現量，還讓原本的基因一起被 silenced 😭
 
+#### C. elegans 實驗研究
+- Fire and colleagues 等人注射針對某種基因 (具體來說是mex-3 mRNA) 反股 (antisense) 的dsRNA 進去線蟲的卵巢裡面
+- 然後讓這些發育的胚胎住在這裡，看看反股的dsRNA是否有interference
+
+|圖中選項|意義|
+|---|---|
+|a|沒有加入 *in sidu* 雜交的probe，對照組|
+|b|卵巢沒有打入RNA的胚胎|
+|c|注入單股RNA|
+|d|注入雙股RNA|
+
+- 可以看到**注入雙股RNA的 d 組，即使加入probe，也看不到 mex-3 mRNA 的存在了**
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/double-stranded_RNA-induced_RNA_interference_causes_destruction_of_a_specific_mRNA--experiment_made_by_Fire_and_colleagues_1128.png)
+
+#### Mechanism of RNAi
+> [!Tip]
+> - **Double-stranded RNA (dsRNA) 如何被細胞內的 machinery 切割成約 21–23 nt 的 small RNA?**
+
+- Zamore 等人他們想知道...
+  - dsRNA 是否會在 cell lysate 中被切成短 RNA？
+  - 切割產物是否來自 dsRNA 的兩條 strands？
+  - 這個過程是否需要 target mRNA？
+  - 單股 antisense RNA 是否也會被切成相同的小 RNA？
+
+| 名稱  | 意義  |
+| --- | --- |
+| dsPp-luc | *Photinus pyralis* luciferase 的 dsRNA |
+| dsRr-luc | *Renilla reniformis* luciferase 的 dsRNA |
+| 7mG-asR-luc | 具 7-methylguanosine cap 的 antisense Rr-luc RNA |
+| Lysate | 細胞萃取液，提供 RNA processing machinery |
+| mRNA | 與相應 luciferase RNA 互補的 target mRNA |
+
+- 研究者使用不同方式標記 RNA。
+  - **s**：只標記 sense strand
+  - **a**：只標記 antisense strand
+  - **a/s**：兩條 strands 都標記
+
+##### lane 1 and 2
+- Lane 1 沒有 lysate，沒有明顯的 21-nt product
+- Lane 2 加入 lysate 後，出現約 21-nt 的 RNA products
+- 這表示 dsRNA 的 processing 需要 lysate 中的 cellular factors
+
+##### lane 3 and 4
+- 加入或不加入 target mRNA，都能看到短 RNA products
+- 因此，dsRNA processing 本身不需要 target mRNA
+
+##### lane 4, 5, 6, 7
+- 研究者分別標記 sense 與 antisense strands...
+  - Lane 4–5：sense strand 被標記
+  - Lane 6–7：antisense strand 被標記
+- 兩組都出現約 21-nt 的 products
+- 這支持 **dsRNA 的兩條 strands 都會被加工成短 RNA**
+
+> [!Note]
+> ##### 結論
+> - dsRNA is degraded into short pieces (21-23 nt)
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/generation_of_21%E2%80%9323-nt_RNA_fragments_in_an_RNAi_competent_Drosophila_embryo_extract--experiment_made_by_Zamore_and_collaborators_1128.png)
+
+#### again 實驗
+> [!Tip] 
+> - 如果 dsRNA 真的能引導 target degradation，那麼改變 dsRNA 的位置，理論上也應該改變 mRNA 被切割的位置
+
+- 研究者在 Rr-luc mRNA 的 **5′ cap 上進行 radioactive labeling**，再把 mRNA 與不同 dsRNA 一起加入 embryo extract
+- 之後在**不同時間點取樣**，將 RNA fragments 進行 electrophoresis，最後用 autoradiography 偵測。
+
+> [!Tip]
+> - 為什麼要標記 5′ cap？因為這樣只有保留原始 5′ 端的 RNA fragments 能被偵測到 😏
+
+- gel 上的 bands 代表的是保留 5′ label 的 RNA degradation products，所以3' 的單股會被水解掉
+- 而且要注意，**band 越往下，代表 RNA fragment 越短。**所以這張 gel 可以讓研究者估算 cleavage 發生的位置
+- 可以發現，似乎這個切點只會覆蓋在 "dsRNA 覆蓋的位置"，例如，由於 C 靠近5'，因此他產生了最短的片段，也就是說，**這張圖呈現出的是 "我的mRNA覆蓋在哪裡，我就會切哪裡"
+**
+
+> [!Note]
+> - 底下箭頭代表的是甚麼呢? 😏
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/the_trigger_dsRNA_dictates_the_boundaries_of_cleavage_of_mRNA_in_RNAi--experiment_made_by_Zamore_and_collaborators.png)
+
+#### 再放大...
+- 提高剛剛那張圖的解析，再做一次電泳...
+  - 他們總共 mapping 了 16 個 cleavage sites。 
+  - 其中 14 個呈現約 21–23 nt 的間距，所以可能酵素就是每 21–23 nt 切一刀
+  - 有一個弱 cleavage site (箭頭指的)，正對應前一個 Figure 裡箭頭標示的那個 
+  - 論文指出，這個弱位點與下一個 cleavage site 相距 **32 nt**，而不是典型的 21–23 nt
+- 該箭頭例外的切割位點，位於一段連續七個 uracil residues 的序列之中
+- 而且，**定位的 16 個 cleavage sites 中，有 14 個位於 uracil 上**
+
+> [!Note]
+> - 連續的U讓酵素不知道要在哪個固定位點下刀 🙂💀
+> - 「奇怪，這個不符合一般切割間距的例外位點，竟然也落在一段 U-rich sequence 裡。難道 RNA sequence 本身也會影響切割位置？」🤔🤔
+> - 作者發現 RNAi-associated cleavage 並不是完全隨機地發生在 RNA sequence 上，而是**呈現出對特定 nucleotide context 的偏好**
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/cleavages_of_target_mRNA_in_RNAi_occur_at_21%E2%80%9323-nt_intervals--experiment_made_by_Zamore_and_collaborators_1128.png)
+
+### 所以我說那個機制呢?
+#### siRNA pathway
+##### dsRNA
+- single RNA strand 經過 **RdRP (RNA-dependent RNA polymerase)** 形成 long dsRNA
+- RdRP 的工作是: 
+
+$$RNA \xrightarrow{\text{RdRP}} dsRNA$$
+
+- 它以 RNA 作為 template，合成互補的 RNA strand
+- 因此原本的 ssRNA 會變成 dsRNA
+- 當然，細胞可以透過 endocytosis 將外來的 dsRNA 送入細胞內
+
+##### Dicer processing
+- Dicer 本身就是一種 RNase III-family endonuclease
+- 它會辨識 dsRNA，並將其切割成短的 RNA duplex，通常約 21～23 nt
+
+$$long\ dsRNA \xrightarrow{\text{Dicer}} siRNA\ duplex$$
+
+- Dicer 的結構具有兩個 RNase III catalytic domains，能夠協調切割 dsRNA 的兩條 strands
+- 切割後的 siRNA duplex 通常具有：
+  - 約 **21～23 bp** 的雙股 RNA
+  - 兩端各自帶有短的 **3′ overhang**，典型為 2 nt
+ 
+
+#### miRNA pathway
+> [!Tip]
+> - siRNA 的典型起點是 long dsRNA；miRNA 則是**細胞自己的 genome 編碼**出來的 regulatory RNA
+
+##### RNA polymerase II 轉錄 pri-miRNA
+- RNAP II 會轉錄 miRNA gene，產生 **pri-miRNA (primary microRNA)**
+- pri-miRNA 是一條較長的 RNA，裡面含有可以形成 **hairpin structure** 的區域 (也就是圖中粉紅色那條有莖環結構的 RNA)
+
+##### Microprocessor complex
+- 接下來，pri-miRNA 在 nucleus 中接受加工。主要參與者有...
+
+| Protein | 功能  |
+| --- | --- |
+| Drosha | RNase III endonuclease，負責切割 pri-miRNA |
+| DGCR8 | 辨識 pri-miRNA 的 hairpin 結構，協助 Drosha 定位 |
+
+- 兩者組成 **Microprocessor complex**
+- Drosha 會在 hairpin 結構附近進行切割，將較長的 pri-miRNA 加工成較短的 **pre-miRNA (precursor miRNA)**
+- 簡單理解...
+
+$$pri\text{-}miRNA \xrightarrow{\text{Drosha + DGCR8}} pre\text{-}miRNA$$
+
+<iframe src="https://Jacklyn301.github.io/molecular_model/9ASN_Human%20Drosha%20and%20DGCR8%20in%20complex%20with%20Pri-miR-98.html" width="100%" height="650px"></iframe>
+
+> [!Important]
+> - 這是 miRNA pathway 與典型 siRNA pathway 很重要的差異：
+>   - **miRNA**：先經過 nuclear processing
+>   - **siRNA**：典型情況下，long dsRNA 可以**直接在 cytoplasm 被 Dicer 加工**
+
+##### Exportin-5
+- pre-miRNA 形成之後，需要離開 nucleus，這時候會使用 **Exportin-5**
+- 在 Ran-GTP 協助下，Exportin-5 可以辨識 pre-miRNA 的結構，形成 export complex，將它運送到 cytoplasm
+- 到達 cytoplasm 後，Ran-GTP hydrolysis 協助 complex 解離，釋放 pre-miRNA
+
+$$pre\text{-}miRNA_{\text{nucleus}} \xrightarrow{\text{Exportin-5}} pre\text{-}miRNA_{\text{cytoplasm}}$$
+
+<iframe src="https://Jacklyn301.github.io/molecular_model/3A6P_Crystal%20structure%20of%20Exportin-5_Ran-GTP_pre-miRNA%20complex.html" width="100%" height="650px"></iframe>
+
+##### Dicer 再加工一次
+- pre-miRNA 到達 cytoplasm 後，同樣會遇到 Dicer
+- Dicer 將 hairpin precursor 切割，產生較短的 miRNA duplex
+
+$$pre\text{-}miRNA \xrightarrow{\text{Dicer}} miRNA\ duplex$$
+
+- miRNA duplex 的兩條 strands 都是 RNA
+  - 其中通常只有一條會成為主要的 functional guide strand
+  - 另一條則稱為 passenger strand
+
+
+<iframe src="https://Jacklyn301.github.io/molecular_model/7XW2_Cryo-EM%20structure%20of%20human%20DICER-pre-miRNA%20in%20a%20dicing%20state.html" width="100%" height="650px"></iframe>
+
+#### RISC loading
+- RISC = RNA-induced silencing complex
+- 它不是單一蛋白質，而是一組參與 RNA silencing 的 protein complex
+- 其中最重要的核心蛋白質是 **Argonaute (AGO)**
+
+> [!Tip]
+> - 下圖的 PIWI 區域帶有 RNase H 活性 😗
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/model_for_slicer_activity_of_Argonaute_1128.png)
+
+<iframe src="https://Jacklyn301.github.io/molecular_model/10JG_Structure%20of%20Human%20Argonaute2-miR200b%20RISC%20bound%20to%2013nt%20long%20target%20in%20open%20conformation.html" width="100%" height="650px"></iframe>
+
+- siRNA duplex 或 miRNA duplex 會被載入 Argonaute-containing complex
+- 這個步驟稱為 **RISC loading**
+
+##### Duplex loading
+- small RNA duplex 被載入 RISC
+- 此時兩條 strands 都還存在 Guide strand 和 Passenger strand
+    
+
+##### Passenger strand removal
+- RISC 需要選擇哪一條 strand 作為 guide，而 Passenger strand 會被移除
+- 某些情況下，Argonaute 可以直接切割 passenger strand；其他情況則可透過解旋與移除機制完成
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/delivery_of_single-stranded_siRNA_to_RISC--the_names_of_the_proteins_are_from_Drosophila_1128.png)
+
+#### target (👉ﾟヮﾟ)👉
+- 當 mature RISC 遇到 target RNA，guide strand 就會與 target sequence 進行 base pairing
+- 這裡有兩種常見情況...
+
+##### siRNA：高度互補配對
+- siRNA 通常與 target mRNA 有**高度甚至近乎完全的序列互補**
+- Argonaute 中具有 slicer activity 的成員 (例如 AGO2) 可以直接切割 target RNA
+
+##### miRNA：通常是不完全互補配對
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/two_pathways_to_gene_silencing_by_miRNAs_1128.png)
+
+- miRNA 則常常不需要與 target mRNA 完全互補。
+- 只要 seed region 與 target mRNA 有**部分配對**，就可能產生 regulatory effect，通常不是切斷，而是...
+  - Inhibition of translation
+  - Deadenylation
+  - Decapping
+
+#### 總結在這
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/mechanism_of_RNAi_1128.png)
+
+### 補充
+#### 不是只有 Drosha
+一般 canonical miRNA pathway：
+
+$$pri\text{-}miRNA \xrightarrow{\text{Drosha + DGCR8}} pre\text{-}miRNA$$
+
+- Mirtron pathway 則是：
+
+$$pre\text{-}mRNA \xrightarrow{\text{Spliceosome}} spliced\ intron$$
+
+- 接著 intron 經過折疊，形成類似 pre-miRNA 的 hairpin
+- 所以 Mirtron 的來源不是獨立的 miRNA primary transcript，而是一般基因的 intron
+- 在正常 splicing 中
+  - 5′ splice site 被辨識
+  - Branch point A 參與第一步 transesterification
+  - Intron 形成 lariat structure
+  - 第二步 transesterification 將兩個 exons ligate 起來
+- 這時候會產生兩個產物：
+  - Mature mRNA
+  - Excised intron lariat
+- 而**這個 intron lariat 裡面就包含 Mirtron sequence**
+
+
+> [!Note]
+> - 所以不要小看一般intron，他們可能也是有用的 ! 😏
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/refs/heads/main/epigenetic_regulation_of_microRNA.jfif)
+
+#### siRNA amplification
+> [!Tip]
+> - **RNAi 不一定是一次性的 silencing。有些生物可以把最初的 siRNA 訊號放大，產生更多 siRNA，讓 gene silencing 持續擴散**
+
+- 這個機制叫做 **siRNA amplification**，核心角色是 **RNA-dependent RNA polymerase (RdRP)**
+- 一般 RNAi 的基本流程是：
+
+$$dsRNA \xrightarrow{Dicer} siRNA \xrightarrow{RISC} target\ mRNA\ silencing$$
+
+- 但具有 RdRP 的生物還能多做一件事: **利用已經存在的 siRNA 作為起始訊號，讓 RdRP 在 target RNA 上合成新的 complementary RNA strand，重新製造 dsRNA**
+- 然後新 dsRNA 再被 Dicer 切割，就能產生更多 siRNA
+- siRNA 的 Guide strand 與 target mRNA 上的互補序列進行 base pairing
+- 此時，siRNA 不只是讓 RISC 辨識 target (也就是切開)，它還能**提供一個起始位置，讓 RdRP 開始合成 RNA**
+- RdRP 以 RNA 作為 template，合成新的 RNA strand
+  - siRNA guide strand 與 target mRNA 配對
+  - RdRP 利用 target mRNA 作為 template
+  - 合成與 target mRNA 互補的新 RNA strand
+  - **形成新的 dsRNA**
+
+> [!Warning]
+> - RdRP **不是把原本的 siRNA 複製一份 !!** 😾
+> - 它是利用 target mRNA 作為 template，合成新的 complementary RNA，進而形成 第二種不同於原本 siRNA 序列，但 target 同一條 mRNS 的 dsRNA
+> - 不是所有物種都有這種東西 !!
+> 
+> | 生物  | RdRP-mediated siRNA amplification |
+> | --- | --- |
+> | C. elegans | 有，secondary siRNA 很重要 |
+> | 植物  | 有，參與 systemic RNA silencing 等機制 |
+> | 哺乳類 | **沒有典型的 RdRP-dependent siRNA amplification** |
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/amplification_of_siRNA_1128.png)
+
+#### RNA-directed heterochromatin formation
+- RITS 全名是 **RNA-induced Transcriptional Silencing complex**
+- 它主要在 *Schizosaccharomyces pombe*（裂殖酵母）的 RNAi-mediated heterochromatin formation 研究中被描述
+- 其中核心成員包括...
+  - **Ago1**：Argonaute protein，負責結合 siRNA
+  - **Chp1**：包含 chromodomain 的蛋白質，可辨識甲基化的 histone H3
+  - **Tas3**：協助組裝及穩定 RITS complex
+- **RITS 並不是直接用 siRNA 去辨識 DNA sequence**
+- 它主要是透過 guide RNA 與正在轉錄的 nascent RNA 配對，間接定位到相應的 chromosomal region
+- 當 RITS 透過 siRNA 與 nascent RNA 配對後，會促進 histone modification
+
+> [!Tip]
+> - 其中最重要的是就是 **Histone H3 lysine 9 methylation (H3K9me)**
+> - 當 H3K9 methylation 增加時，更多 Swi6 就能被招募到該區域，最終形成染色質
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/2_image_bank/main/model_for_the_involvement_of_the_RNAi_machinery_in_the_heterochromatization_at_Schizosaccharomyces_pombe_centromere_1128.png)
+
+
+| 特徵  | RISC | RITS |
+| --- | --- | --- |
+| 全名  | RNA-induced silencing complex | RNA-induced transcriptional silencing complex |
+| 核心角色 | Argonaute | Ago1 等 |
+| Guide RNA | siRNA / miRNA | siRNA |
+| 主要 target | 通常是 target RNA | 與 chromatin-associated nascent RNA 配對 |
+| 主要作用 | Post-transcriptional silencing | Transcriptional silencing |
+| 結果  | mRNA degradation / translation repression | Heterochromatin formation |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
