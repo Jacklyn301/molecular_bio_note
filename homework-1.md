@@ -7,11 +7,10 @@ title: homework-1
 ## CHAPTER 17
 
 ### 1\. Explain the role of three initiation factors in prokaryotic translation.
-- IF2 is the major factor promoting binding of $fMet-tRNA^f_{Met}$
-- IF3 bind to the 30S subunit, prevents reassociation between the ribosomal subunits.
-- IF-3is the most important factor to mediate the mRNA molecule
-binding to 16S rRNAin 30S ribosome subunit.
-- furthermore, IF-1 andIF-2are helper factors in the 30S initiation complex formation.
+- IF2 主要負責幫忙促進 binding of $fMet-tRNA^f_{Met}$
+- IF3 結合在 30S subunit, 避免 ribosomal subunits 的再次結合
+- IF-3 is the most important factor to mediate the mRNA molecule binding to 16S rRNAin 30S ribosome subunit.
+- furthermore, IF-1 and IF-2 一起幫助initiation factor的形成。
 
 ### 2\. Explain what the Shine-Dalgarno sequence and the Kozak sequence are and compare their roles.
 
@@ -26,14 +25,15 @@ $$5'-AGGAGGU-3'$$
 
 $$5’-CCRCCAUGG-3’$$
 
-| Feature | Shine-Dalgarno (S-D) sequence | Kozak sequence |
-| --- | --- | --- |
-| Organism | Prokaryotes | Eukaryotes |
-| Location | Upstream of the start codon (AUG) | Surrounds the start codon (AUG) |
-| Recognition | Base-pairs with the 3′ end of 16S rRNA | Recognized by the scanning 40S ribosomal subunit and initiation factors |
-| Main role | Positions the ribosome correctly at the start codon | Helps the ribosome recognize the correct start codon |
-| Mechanism | Direct RNA–RNA base pairing | Sequence context influences start codon recognition |
-| Function | Facilitates accurate translation initiation | Regulates the efficiency of translation initiation |
+| Feature     | Shine-Dalgarno (S-D) sequence                       | Kozak sequence                                                          |
+| ----------- | --------------------------------------------------- | ----------------------------------------------------------------------- |
+| Organism    | Prokaryotes                                         | Eukaryotes                                                              |
+| Location    | Upstream of the start codon (AUG)                   | Surrounds the start codon (AUG)                                         |
+| Recognition | Base-pairs with the 3′ end of 16S rRNA              | Recognized by the scanning 40S ribosomal subunit and initiation factors |
+| Main role   | Positions the ribosome correctly at the start codon | Helps the ribosome recognize the correct start codon                    |
+| Mechanism   | Direct RNA–RNA base pairing                         | Sequence context influences start codon recognition                     |
+| Function    | Facilitates accurate translation initiation         | Regulates the efficiency of translation initiation                      |
+|             |                                                     |                                                                         |
 
 
 ### 3\. Draw a diagram of the steps in translation initiation in eukaryotes, showing the effects of each class of initiation factor.
@@ -184,7 +184,7 @@ $$Rib\cdot TC \xrightarrow{k_{-1}} Rib+TC$$
 
 ![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/the_double_sieve_of_isoleucine-tRNA_synthetase_1217.png)
 
-### 4\. Outline the evidence for the importance of the 2'-OH of A2451 of the 23 rRNA in transpeptidation.
+### 4\. Outline the evidence for the importance of the 2'-OH of A2451 of the 23S rRNA in transpeptidation.
 
 ![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/diagram_evidence%20for%20the%20importance%20of%20the%202-OH%20of%20A2451.jpg)
 
