@@ -899,3 +899,376 @@ $$TTGGGG (repeat)$$
 - 但這裡有一個物種差異：在人類，負責結合 telomeric ssDNA 的是 POT1，它屬於 Shelterin complex
 
 ![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/the_shelterin-telomere_complex_1220.png)
+
+---
+
+## chapter 22
+### Introduction of Recombination Mechanism
+- Homologous recombination: 同源重組，高度相似的 DNA 序列，透過同源序列配對、交換 DNA
+- Site-specific recombination: 位點特異性重組，特定短 DNA 序列，Recombination enzyme 在指定位置切接 DNA
+- Transposition recombination，轉位重組，Transposable element 的末端序列或相關訊號，DNA 片段移動到新的位置
+- Illegitimate recombination，非同源／非法重組，不需要長段同源序列，不依賴高度序列相似性，可能造成 DNA rearrangement
+
+#### inter vs intra
+- intermolecular crossover: 指的是兩個不同的 DNA molecules 之間發生 homologous recombination。
+  - 兩條 homologous chromosomes 之間的 crossing-over。
+  - 不同 DNA molecules 之間的 homologous exchange。
+  - 某些 plasmids 之間的 recombination。
+- intramolecular crossover: 指的是同一條 DNA molecule 上，兩個 homologous regions 之間發生 recombination。
+
+##### A. Direct repeats（同方向）
+- Before:
+
+```text
+─── A ───── X ───── A ───
+```
+
+- After:
+
+```text
+
+─── A ───   +       circular X
+```
+
+- 通常會造成中間片段的 deletion，並可能形成一個 circular DNA molecule。
+
+##### B. Inverted repeats（反方向）
+- Before:
+
+```text
+─── A → ───── X ───── ← A ───
+```
+
+- After:
+
+```text
+─── A → ─── reversed X ─── ← A ───
+```
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/Examples_of_recombination_1226.png)
+
+> [!Tip]
+> - 先配對
+> - 然後斷掉兩個DNA各自一邊的 strand
+> - 重新建立磷酸二酯鍵，接合它們
+> - 然後對另外兩股也做同樣的事情
+
+### different model
+#### The Holliday Model
+- 是 homologous recombination 裡非常重要的結構。你可以把它想成：兩個 homologous DNA duplex 發生 strand exchange 後，形成的四股 DNA 交叉連接點
+  - **Step 1. Nick formation**: 兩個 homologous DNA molecules 的相對應位置發生單股切割（nicks）
+  - **Step 2. Strand exchange**: 被切開的 DNA strands 與另一條 DNA 的互補 strands 配對，形成交叉連接
+  - **Step 3. Branch migration**: Holliday junction 沿著 DNA 移動，使 heteroduplex DNA region 擴大或縮小
+  - **Step 4. Resolution**: Holliday junction 被 resolvase 切割並重新連接，產生不同的 recombinant products
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/structure_of_Holliday_junction_1226.png)
+
+#### The Meselson-Radding Model
+- Meselson-Radding model 是另一個解釋 homologous recombination 如何發生的經典模型。它和 Holliday model 都會形成 Holliday junction，但兩者在最初的 DNA cleavage 和 strand exchange 步驟有明顯差異
+- Meselson 和 Radding 提出的模型，採用不同的起始方式：**只有其中一條 DNA molecule 先發生 single-strand nick**
+  - **Step 1. Single-strand nick**: 其中一條 homologous DNA duplex 發生 nick，產生可供 DNA synthesis 使用的 3′-OH end
+  - **Step 2. DNA strand displacement**: DNA polymerase 從 3′-OH 開始延伸，同時使原本的另一條 strand 被置換出來
+  - **Step 3. Strand invasion**: 被置換出來的 strand 參與與另一條 homologous DNA duplex 的配對，形成 heteroduplex DNA
+  - **Step 4. Holliday junction formation**: 透過後續的 strand exchange 和 DNA ligation，形成 Holliday junction
+  - **Step 5. Branch migration and resolution**: Holliday junction 可以移動，最後經過 resolution 產生 recombinant DNA
+
+#### The RecBCD Pathway Overview
+- RecBCD 是一個 ATP-dependent helicase-nuclease complex，負責處理 DNA double-strand break，並協助啟動 homologous recombination
+- 會在 $\chi$ 序列上面切出單股斷裂，也就是說，當 RecBCD 遇到 Chi site 時，會發生功能轉換：
+  - 改變 nuclease activity。
+  - 降低對特定 DNA strand 的降解。
+  - 促進產生 3′ single-stranded DNA tail
+- RecBCD 會協助將 RecA 載入產生的 3′ ssDNA tail。
+- RecA 接著：
+  - 1\. 搜尋 homologous DNA sequence。
+  - 2\. 進行 strand invasion。
+  - 3\. 形成 D-loop。
+  - 4\. 啟動後續 homologous recombination。
+- 這樣 DNA 就可以利用 homologous DNA 作為 template 進行修復
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/The_RecBCD_pathway_of_homologous_recombination_1226.png)
+
+<iframe src="https://Jacklyn301.github.io/2_molecular_model/6SJB_Cryo-EM%20structure%20of%20the%20RecBCD%20Chi%20recognised%20complex.html" width="100%" height="600px"></iframe>
+
+#### migration
+##### 1. RuvA：辨識並固定 Holliday junction
+- RuvA 是 Holliday junction recognition protein。
+- 它主要負責：
+  - Recognizes Holliday junction。
+  - 結合四臂 DNA junction 的中心區域。
+  - 將 DNA strands 組織在適合 branch migration 的構型。
+  - 招募並協助 RuvB 定位。
+- 可以把 RuvA 想成 junction organizer。
+- 它不是主要負責消耗 ATP、推動 DNA 的 motor
+
+##### 2. RuvB：ATP-dependent branch migration motor
+- RuvB 是 ATP-dependent DNA helicase/motor。
+- 它會在 Holliday junction 的兩側組裝成 ATPase ring，與 DNA 互動。
+- 主要功能：
+  - 1\. Binding and hydrolysis of ATP
+  - 2\. 利用 ATP hydrolysis 提供能量
+  - 3\. 推動 DNA duplex through the RuvB motor
+  - 4\. 使 Holliday junction 沿著 DNA 移動
+
+> [!Note]
+> - **這個過程就是 branch migration** 🐱
+
+<iframe src="https://Jacklyn301.github.io/2_molecular_model/7X7Q_CryoEM%20structure%20of%20RuvA-RuvB-Holliday%20junction%20complex.html" width="100%" height="600px"></iframe>
+
+#### SSB protein
+- SSB 和 RecA 都需要與 ssDNA 互動，所以它們必須協調 loading。
+- 在 E. coli 中：
+  - RecBCD 可以協助 RecA loading。
+  - RecFOR pathway 可以協助 RecA 取代 ssDNA 上的 SSB。
+  - RecO、RecR 等 mediator proteins 可以協助 RecA 在 SSB-coated ssDNA 上形成 filament
+- 也就是說，SSB 不是單純把 DNA 封死，而是保護 ssDNA，同時需要讓 RecA 能夠接手
+
+#### RecA
+> [!Tip]
+> - SSB負責保護ssDNA，RecA負責**找出同源序列在哪裡，並且對齊**
+
+- RecA 會沿著 single-stranded DNA polymerize，形成 RecA-ssDNA nucleoprotein filament
+- 接下來 RecA-ssDNA filament 會與 double-stranded DNA 接觸，嘗試辨識其中是否存在 homologous sequence
+- 其中辨識的最低限度**大概是約30~150bp左右**
+- 找到 homologous sequence 之後，RecA 會促進 incoming ssDNA 與目標 dsDNA 的其中一條 strand 配對
+- 原本的另一條 strand 被排開
+- 這會形成：
+
+$$D-loop\ (Displacement loop)$$
+
+- 也就是：
+  - Incoming ssDNA 與 homologous strand 配對。
+  - 原本的 complementary strand 被 displacement。
+  - 形成三股 DNA 相關的結構
+
+> [!Tip]
+> - 記得，RecA需要ATP把自己從單股上分開來
+
+<iframe src="https://Jacklyn301.github.io/2_molecular_model/7JY7_Structure%20of%20a%2012%20base%20pair%20RecA-D%20loop%20complex.html" width="100%" height="600px"></iframe>
+
+#### RecBCD protein: a closer look
+##### ATPase activity
+- RecB 和 RecD 都具有 ATPase activity。
+
+$$ATP + H_2O \rightarrow ADP + P_i$$
+
+- ATP hydrolysis 提供能量，讓 RecBCD 能夠沿著 DNA 移動並進行 unwinding
+
+##### Nuclease activity
+- RecBCD 同時具有 nuclease activity，可以切割被 unwound 的 DNA strands。
+- 不過這個活性主要與 RecB subunit 的 nuclease domain 有關。
+- 當 RecBCD 遇到 $\chi$ sequence：
+
+$$5'-GCTGGTGG-3'$$
+
+
+- 它會改變 nuclease activity：
+  - 對其中一條 DNA strand 的降解受到抑制。
+  - 促進產生 3′ ssDNA tail。
+  - 有利於後續 RecA loading
+
+##### DNA helicase
+- RecBCD 是一個 bipolar helicase complex。
+  - RecB 沿著一條 DNA strand 移動。
+  - RecD 沿著另一條 DNA strand 移動。
+  - 兩者協同使 double-stranded DNA unwinding
+
+#### 實驗開始
+- Ponticelli et al. (1985), Cell，研究主題是：**Chi-dependent DNA strand cleavage by recBC enzyme.**
+- 它不是單純測試 RecBCD 能不能解旋 DNA，而是設計了一個 nicking assay，直接觀察 RecBCD 是否會在 Chi site 附近切割 DNA
+- 研究者準備了一段約 1.58 kb 的 DNA fragment：
+  - 一組 DNA 含有 Chi site（Chi +）。
+  - 另一組 DNA 不含 Chi site（Chi −）。
+  - Chi site 距離 DdeI restriction end 約 80 bp。
+  - 研究者在 DdeI end 的 3′ 端加上 radioactive $^{32}P$ label
+
+> [!Tip]
+> - 如果 RecBCD 在 Chi site 附近 nick DNA，距離標記端約 80 bp 的那一小段 DNA 就會被釋放出來
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/chi-specific_nicking_of_DNA_by_RecBCD_1226.png)
+
+#### Kowalczykowski
+- 他做的實驗不太一樣，是看出 joint 形成的速度多快 (跑電泳，看看joint的DNA的比例)
+  - 紅色: RecA + RecBCD + SSB，快速形成 joint molecules
+  - 藍色: RecA + SSB，沒有 RecBCD，其中一條 DNA heat-denatured，仍然快速形成 joint molecules
+  - 綠色: 除 RecA 外的所有成分先混合，最後才加入 RecA，Joint formation 較慢
+
+> [!Important]
+> - 藍色線條是怎麼一回事?? 🤔
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/RecBCD-dependence_of_strand_exchange_between_two_duplex_DNAs--Kowalczykowski_and_coworkers_1226.png)
+
+- 先想 RecBCD 原本負責什麼：
+  - Unwind double-stranded DNA。
+  - Process DNA ends。
+  - 產生可供 RecA 使用的 ssDNA。
+- 但是研究者在藍色組中，直接將其中一條 DNA heat-denature
+- Heat denaturation 會破壞 DNA strands 之間的 hydrogen bonding，使兩條 strands 分離。
+- 因此，研究者等於繞過了 RecBCD 原本提供的一部分功能：**不需要 RecBCD 先幫忙 unwinding，就已經有 ssDNA 可以提供給 RecA**
+- 接下來 RecA 就能促進 homologous pairing 和 strand exchange。
+- 這就是藍線能夠上升的原因
+
+#### 蛋白質-核酸交互作用
+- RuvB要有RuvA才可以接上去，兩的都不接普通的DS，RuvA直接跟holliday junction有交互作用
+- 可以看到，只有加入RuvB的情況下，只出現junction條紋，代表單純RuvB，無法和junction有交互作用
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/detecting_a_RuvA%E2%80%93RuvB%E2%80%93Holliday_junction_complex--Parsons_and_West_1226.png)
+
+#### RuvC protein
+> [!Tip]
+> - 簡單，RuvC負責把Junction剪掉 :3 
+
+- RuvC結合在junction上面，並且把它們變成DS
+- 所以可以看到下圖，隨著加入的RuvC越多，DS (dna duplex) 就越多
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/RuvC_can_resolve_a_synthetic_Holliday_junction_1226.png)
+
+<iframe src="https://Jacklyn301.github.io/2_molecular_model/6S16_T.%20thermophilus%20RuvC%20in%20complex%20with%20Holliday%20junction%20substrate.html" width="100%" height="600px"></iframe>
+
+> [!Note]
+> - RuvAB 和 RuvC **不只是各自處理 Holliday junction**，它們在功能上也有協調，並且有研究支持兩者之間存在 protein-protein interaction
+> - **三個會一起工作，並且遷移到正確的地方並cut**
+
+#### RuvA結合，RuvB遷移，RuvC切開，那切哪裡?
+- RuvC 不會隨機切四條 DNA strands，而是辨識 Holliday junction 的中心結構，選擇其中一組相對的 strands 進行 cleavage
+- 更精確地說，常見的 consensus cleavage site 是：
+
+$$5'-(A/T)TT \downarrow (G/C)-3'$$
+
+### Homologous Recombination in Eukaryotes
+- 減數分裂多數時候跟著互換一起
+- 這個機制跟homologous recombination 非常相似
+- 最常用來研究真核減數分裂的模式生物就是酵母菌
+- 不過互換起始的方式不同於細菌
+
+#### DSB 出現了
+- 細菌的recombination會先產生nick，但是人類就是DSB了
+- 但是 ! **DSB一樣可以產生holliday junction，只是兩個holliday junction**
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/model_for_meiotic_recombination_in_yeast_1226.png)
+
+### 實驗開始
+> [!Tip]
+> - Yeast cells 在 recombination initiation site 被誘導後，DNA 是否真的發生 double-strand break (DSB)
+
+- 研究者使用一個 plasmid，裡面插入約 15 kb 的 yeast DNA。這段 DNA 含有 recombination initiation site
+  - Yellow: 15-kb yeast DNA insert
+  - Red: CEN4
+  - Blue: ARS1
+  - Green: TRP1、URA3 等 plasmid loci
+  - L、R: Southern blot probes 的位置
+- 研究者將 plasmid-bearing yeast cells 進行 induction，並在不同時間收集 DNA
+- linear monomer: 一個 plasmid 發生 DSB 後形成的線性 DNA
+
+> [!Important]
+> - **4 小時左右出現 Linear monomers !**
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/detecting_a_double-stranded_DNA_break_in_a_plasmid_bearing_a_recombination_initiation_site_1226.png)
+
+#### Isolation of DSB-associated protein in mutant yeasts
+> [!Tip]
+> - 造成 DSB 的 Spo11，是否真的與被切開的 DNA ends 保持連結？
+> - 核心背景：在 yeast meiosis 中，**Spo11 是負責製造 DSB 的 protein**。它的作用方式很特別，並不是切完 DNA 就立刻離開，而是會與 DNA ends 形成 covalent linkage
+
+- 在正常情況下：
+  - 1\. Spo11 製造 DSB
+  - 2\. Spo11 covalently attached to 5′ DNA ends
+  - 3\. MRX complex 參與移除 Spo11
+  - 4\. DNA ends 進行 resection
+  - 5\. 產生 3′ ssDNA tails，進入 homologous recombination
+- 但是在 rad50S mutant 中，DSB processing 出現缺陷。
+- 結果：
+  - DSB 仍然可以形成。
+  - DSB 後續處理受到阻礙。
+  - DSB 無法正常進入後續 repair pathway。
+  - 因此 DSB intermediates 大量累積。
+
+> [!Important]
+> - 關鍵: rad50S 是一種特定的 Rad50 mutant allele，不是直接把整個 RAD50 gene 刪除
+
+##### spo11-Δ mutant：DSB 根本沒有被啟動
+- 這個就比較直接了。
+- Spo11 是 meiotic DSB initiator。如果把 SPO11 gene deletion，就沒有正常的 Spo11-mediated DSB initiation
+
+#### Model for the participation of Spo11
+- 在 meiosis 中，酵母利用 Spo11 主動製造 double-strand breaks
+- Spo11 是 topoisomerase VI-related protein，利用 active-site tyrosine 攻擊 DNA phosphodiester backbone。結果：
+  - DNA 兩條 strands 都被切開。
+  - 每一個 DNA end 的 5′ 端都會與 Spo11 形成 covalent linkage。
+  - 產生 Spo11-bound DSB
+- 接下來要解決一個問題：
+
+> [!Tip]
+> - Spo11 還黏在 DNA 的 5′ ends 上，DNA 要怎麼進行 homologous recombination？
+
+- 酵母會利用：
+  - Mre11
+  - Rad50
+  - Xrs2
+- 這三個蛋白組成 MRX complex，另外還有 Sae2，協助 DSB end processing
+- 這一段切下來後的短的核甘酸大概是12-37 nt長
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/model_for_the_participation_of_Spo11_in_DSB_formation_1226.png)
+
+#### DSB End Resection
+- Spo11 造成 DSB，接著 **MRX complex (Mre11-Rad50-Xrs2)** 和 Sae2 協助移除 Spo11
+- resection: MRX complex 不只是移除 Spo11，也參與 early end resection。
+Mre11 具有兩種 nuclease activities：
+  - **Endonuclease**: 內部切割 DNA，在 Spo11 attachment site 附近切割
+  - **3′ → 5′ exonuclease**: 從 DNA end 往內降解，具有 DNA end processing 功能
+- 它會在被 Spo11 連接的 5′ strand 附近切開，讓 Spo11-linked oligonucleotide 得以釋放
+- 接著，Mre11-associated processing 與其他 nuclease machinery 協同，產生 resected DNA ends
+- 3′ ssDNA 會先被特定的 DNA-binding proteins 結合，之後 recombinase 取代或重新組織這些蛋白，形成 invasion-competent filament。
+
+> [!Note]
+> - **最後結合時，形成兩個holliday conjunction**
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/model_for_DSB_end_resection_prior_to_release_of_Spo11-oligonucleotides_1226.png)
+
+### Gene Conversion
+- Gene conversion（基因轉換）是 homologous recombination 過程中，兩條 homologous DNA 原本不相同的 allele，最後其中一方的序列被修正成另一方的序列的現象
+- 原本：
+  - Homolog A：allele A
+  - Homolog B：allele a
+- 經過 recombination-associated repair，兩者可能變成：
+  - Homolog A：A
+  - Homolog B：A
+- 這就是 gene conversion。
+
+> [!Important]
+> - 注意：這不是兩條 chromosome 互相交換整段 DNA，而是**其中一條的 sequence information 被修正**
+> - 當然，**這種現象也可能發生在非allele的基因上面 !!**
+
+#### heteroduplex
+
+- 它通常與 heteroduplex DNA formation 和 mismatch repair 有關。
+- 例如在 meiotic recombination 中：
+  - Step 1. Strand invasion: Rad51 / Dmc1 促進一條 3′ ssDNA 侵入 homologous duplex
+  - Step 2. Heteroduplex formation: 兩條來自不同 homologous chromosomes 的 DNA strands 配對。
+- 假設兩個 homologues 在某個位置有 **SNP: 1A, 2G**，當它們形成 heteroduplex 時，可能產生 **mismatch (A跟G不可以match)**
+- 細胞的 mismatch repair machinery 辨識並修復這個 mismatch，例如把1A變成1C
+- 結果其中一條 DNA 的序列資訊**被轉換成另一條的資訊**
+
+![image alt](https://raw.githubusercontent.com/Jacklyn301/3_image_bank/main/model_for_gene_conversion_in_sporulating_Neurospora_1226.png)
+
+#### Gene Conversion Without Mismatch Repair
+##### invading strand 的部分 DNA 被移除（resection）
+- 這裡有個需要注意的地方：它不是說 Rad51/Dmc1 把整條 invading strand 拆掉，而是局部 DNA sequence 被移除或加工。
+- 這會讓後續 DNA synthesis 有機會重新複製一段 donor DNA 上的 sequence information
+
+##### DNA repair synthesis
+- 原本 donor 和 recipient 有不同的 sequence，但 repair synthesis 使 recipient 複製 donor 的資訊
+
+##### Branch migration and resolution
+- 在 recombination intermediate 中，會有四條 DNA strands 參與：
+  - 兩條來自 donor DNA。
+  - 兩條來自 recipient DNA。
+- Branch migration 會改變 heteroduplex region 的範圍，也就是改變 strands 互相配對的位置
+- Resolution 則會切開 Holliday junction，讓 DNA molecules 分離
+- 但這兩個過程本身不會把 DNA sequence information 重新複製或交換。
+
+> [!Tip]
+> ##### 換句話說：
+> - DNA synthesis：可以改變 DNA sequence information。
+> - Branch migration：改變 DNA strands 的配對關係。
+> - Resolution：決定 DNA molecules 最後如何分離。
